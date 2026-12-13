@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Rent a Car - Login</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+
+        <header>
+            <nav>
+                <h1>Rent a Car</h1>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="cars.html">Cars</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="register.html">Register</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="login">
+                <div class="login-container">
+
+                    <h2>Login</h2>
+                    <p>Welcome back! Login to your account.</p>
+
+                    <form onsubmit="return login()">
+
+                        <label for="email">Email</label>
+                        <input type="email" id="email"
+                               placeholder="Enter your email" required>
+
+                        <label for="password">Password</label>
+                        <input type="password" id="password"
+                               placeholder="Enter your password" required>
+
+                        <button type="button" onclick="showPassword()">
+                            Show / Hide Password
+                        </button>
+
+                        <div class="remember">
+                            <input type="checkbox" id="remember">
+                            <label for="remember">Remember me</label>
+                        </div>
+
+                        <button type="submit">Login</button>
+
+                        <p>
+                            Don't have an account?
+                            <a href="register.html">Register here</a>
+                        </p>
+
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Rent A Car. All rights reserved.</p>
+        </footer>
+
+        <script src="js/script.js"></script>
+
+    </body>
+</html>
